@@ -1,0 +1,20 @@
+# 设计文档（本地保留，不上传）
+项目方案/
+视觉设计方案 UI/
+项目架构/
+项目简介/
+
+# 内部文档
+CONSTITUTION.md
+AGENT.md
+
+# Logo 源文件（保留导出的 PNG）
+logo/export-*.html
+
+# 演示文稿
+presentation.html
+slides/
+
+# 系统文件
+.DS_Store
+Thumbs.db

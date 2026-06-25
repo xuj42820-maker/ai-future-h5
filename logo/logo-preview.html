@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>智启未来 Logo</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Noto+Sans+SC:wght@400;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    gap: 60px;
+    padding: 40px;
+    background: #050816;
+    font-family: 'Noto Sans SC', sans-serif;
+  }
+
+  .variant {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .variant-label {
+    color: #64748B;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  /* ===== Variant A: Icon Mark ===== */
+  .logo-icon {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .logo-icon .ring {
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    background: conic-gradient(from 180deg, #4A7AE8, #38BDF8, #6B5CE6, #4A7AE8) border-box;
+    -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+  }
+
+  .logo-icon .ring-inner {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 1.5px solid rgba(74, 122, 232, 0.3);
+  }
+
+  .logo-icon .core {
+    position: relative;
+    z-index: 2;
+    width: 64px;
+    height: 64px;
+    background: radial-gradient(circle at 40% 40%, #38BDF8, #4A7AE8 50%, #6B5CE6 100%);
+    border-radius: 50%;
+    box-shadow:
+      0 0 30px rgba(56, 189, 248, 0.4),
+      0 0 60px rgba(74, 122, 232, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .logo-icon .core svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  /* Circuit nodes */
+  .logo-icon .node {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: #38BDF8;
+    border-radius: 50%;
+    box-shadow: 0 0 8px rgba(56, 189, 248, 0.6);
+  }
+  .logo-icon .node:nth-child(4) { top: 20px; left: 50%; transform: translateX(-50%); }
+  .logo-icon .node:nth-child(5) { bottom: 20px; left: 50%; transform: translateX(-50%); }
+  .logo-icon .node:nth-child(6) { left: 20px; top: 50%; transform: translateY(-50%); }
+  .logo-icon .node:nth-child(7) { right: 20px; top: 50%; transform: translateY(-50%); }
+
+  .logo-icon .line {
+    position: absolute;
+    background: linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.3), transparent);
+  }
+  .logo-icon .line-v {
+    width: 1px;
+    height: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .logo-icon .line-v.top { top: 28px; }
+  .logo-icon .line-v.bottom { bottom: 28px; }
+  .logo-icon .line-h {
+    height: 1px;
+    width: 40px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .logo-icon .line-h.left { left: 28px; }
+  .logo-icon .line-h.right { right: 28px; }
+
+  /* ===== Variant B: Wordmark ===== */
+  .logo-wordmark {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .logo-wordmark .mark {
+    width: 48px;
+    height: 48px;
+    background: radial-gradient(circle at 40% 40%, #38BDF8, #4A7AE8 60%, #6B5CE6);
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(45deg);
+  }
+  .logo-wordmark .mark svg {
+    width: 24px;
+    height: 24px;
+    transform: rotate(-45deg);
+  }
+
+  .logo-wordmark .text {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .logo-wordmark .title-zh {
+    font-size: 32px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #F1F5F9 0%, #38BDF8 50%, #4A7AE8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 4px;
+    line-height: 1.2;
+  }
+
+  .logo-wordmark .title-en {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748B;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    margin-top: 2px;
+  }
+
+  /* ===== Variant C: Full Lockup ===== */
+  .logo-full {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .logo-full .icon-large {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .logo-full .icon-large .ring {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    background: conic-gradient(from 180deg, #4A7AE8, #38BDF8, #6B5CE6, #4A7AE8) border-box;
+    -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+  }
+
+  .logo-full .icon-large .core {
+    position: relative;
+    z-index: 2;
+    width: 56px;
+    height: 56px;
+    background: radial-gradient(circle at 40% 40%, #38BDF8, #4A7AE8 50%, #6B5CE6 100%);
+    border-radius: 50%;
+    box-shadow: 0 0 24px rgba(56, 189, 248, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .logo-full .icon-large .core svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .logo-full .text-group {
+    text-align: center;
+  }
+
+  .logo-full .title-main {
+    font-size: 42px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #F1F5F9, #38BDF8, #4A7AE8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 8px;
+  }
+
+  .logo-full .title-sub {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #64748B;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    margin-top: 8px;
+  }
+
+  .logo-full .divider {
+    width: 80px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #4A7AE8, #38BDF8, #4A7AE8, transparent);
+  }
+
+  .logo-full .tagline {
+    font-size: 14px;
+    color: #94A3B8;
+    letter-spacing: 4px;
+  }
+
+  /* SVG icon shared */
+  .brain-icon path, .brain-icon circle {
+    fill: none;
+    stroke: #fff;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+</style>
+</head>
+<body>
+
+<!-- Variant A: Icon Mark Only -->
+<div class="variant">
+  <div class="variant-label">A · Icon Mark</div>
+  <div class="logo-icon">
+    <div class="ring"></div>
+    <div class="ring-inner"></div>
+    <div class="core">
+      <svg class="brain-icon" viewBox="0 0 24 24">
+        <path d="M12 2C9.5 2 7.5 3.5 7 5.5C5.5 5.8 4 7 3.5 8.5C2.5 10 2.5 12 3.5 13.5C3 15 3.5 17 5 18C5.5 19.5 7 20.5 8.5 21C10 22 12 22 12 22C12 22 14 22 15.5 21C17 20.5 18.5 19.5 19 18C20.5 17 21 15 20.5 13.5C21.5 12 21.5 10 20.5 8.5C20 7 18.5 5.8 17 5.5C16.5 3.5 14.5 2 12 2Z"/>
+        <path d="M12 2V22"/>
+        <path d="M7 7C9 8 10 10 10 12"/>
+        <path d="M17 7C15 8 14 10 14 12"/>
+        <circle cx="9" cy="14" r="1" fill="#fff"/>
+        <circle cx="15" cy="14" r="1" fill="#fff"/>
+      </svg>
+    </div>
+    <div class="node"></div>
+    <div class="node"></div>
+    <div class="node"></div>
+    <div class="node"></div>
+    <div class="line line-v top"></div>
+    <div class="line line-v bottom"></div>
+    <div class="line line-h left"></div>
+    <div class="line line-h right"></div>
+  </div>
+</div>
+
+<!-- Variant B: Horizontal Wordmark -->
+<div class="variant">
+  <div class="variant-label">B · Wordmark</div>
+  <div class="logo-wordmark">
+    <div class="mark">
+      <svg class="brain-icon" viewBox="0 0 24 24">
+        <path d="M12 2C9.5 2 7.5 3.5 7 5.5C5.5 5.8 4 7 3.5 8.5C2.5 10 2.5 12 3.5 13.5C3 15 3.5 17 5 18C5.5 19.5 7 20.5 8.5 21C10 22 12 22 12 22C12 22 14 22 15.5 21C17 20.5 18.5 19.5 19 18C20.5 17 21 15 20.5 13.5C21.5 12 21.5 10 20.5 8.5C20 7 18.5 5.8 17 5.5C16.5 3.5 14.5 2 12 2Z"/>
+        <path d="M12 2V22"/>
+        <path d="M7 7C9 8 10 10 10 12"/>
+        <path d="M17 7C15 8 14 10 14 12"/>
+      </svg>
+    </div>
+    <div class="text">
+      <div class="title-zh">智启未来</div>
+      <div class="title-en">AI Empowering New Life</div>
+    </div>
+  </div>
+</div>
+
+<!-- Variant C: Full Lockup -->
+<div class="variant">
+  <div class="variant-label">C · Full Lockup</div>
+  <div class="logo-full">
+    <div class="icon-large">
+      <div class="ring"></div>
+      <div class="core">
+        <svg class="brain-icon" viewBox="0 0 24 24">
+          <path d="M12 2C9.5 2 7.5 3.5 7 5.5C5.5 5.8 4 7 3.5 8.5C2.5 10 2.5 12 3.5 13.5C3 15 3.5 17 5 18C5.5 19.5 7 20.5 8.5 21C10 22 12 22 12 22C12 22 14 22 15.5 21C17 20.5 18.5 19.5 19 18C20.5 17 21 15 20.5 13.5C21.5 12 21.5 10 20.5 8.5C20 7 18.5 5.8 17 5.5C16.5 3.5 14.5 2 12 2Z"/>
+          <path d="M12 2V22"/>
+          <path d="M7 7C9 8 10 10 10 12"/>
+          <path d="M17 7C15 8 14 10 14 12"/>
+          <circle cx="9" cy="14" r="1" fill="#fff"/>
+          <circle cx="15" cy="14" r="1" fill="#fff"/>
+        </svg>
+      </div>
+    </div>
+    <div class="text-group">
+      <div class="title-main">智启未来</div>
+      <div class="title-sub">AI Empowering New Life</div>
+    </div>
+    <div class="divider"></div>
+    <div class="tagline">数智赋能新生活</div>
+  </div>
+</div>
+
+</body>
+</html>

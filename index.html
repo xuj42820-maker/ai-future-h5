@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <!-- ========================================
+       基础 Meta 标签
+       ======================================== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- SEO Meta 标签 -->
+  <title>智启未来 — AI赋能新生活</title>
+  <meta name="description" content="智启未来 — AI赋能新生活。探索人工智能如何改变我们的世界，从数据觉醒到智慧生活，感受AI的无限可能。">
+  <meta name="keywords" content="AI,人工智能,智慧生活,数字化转型,科技创新,智启未来,数字素养,数智中国">
+  <meta name="author" content="智启未来">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#050816">
+
+  <!-- Open Graph 标签（社交分享） -->
+  <meta property="og:title" content="智启未来 — AI赋能新生活">
+  <meta property="og:description" content="探索人工智能如何改变我们的世界，从数据觉醒到智慧生活，感受AI的无限可能。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="智启未来">
+
+  <!-- Twitter Card 标签 -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="智启未来 — AI赋能新生活">
+  <meta name="twitter:description" content="探索人工智能如何改变我们的世界，从数据觉醒到智慧生活，感受AI的无限可能。">
+
+  <!-- ========================================
+       字体预加载
+       ======================================== -->
+  <link rel="preload" href="fonts/SpaceGrotesk-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/SpaceGrotesk-Medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/SourceSans3-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/SourceSans3-Light.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/JetBrainsMono-Medium.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Favicon（SVG — 跨平台一致渲染） -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%234A7AE8'/%3E%3Cstop offset='100%25' stop-color='%2338BDF8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='16' cy='16' r='14' fill='url(%23g)'/%3E%3Cpath d='M10 18c0-3.3 2.7-6 6-6s6 2.7 6 6' stroke='%23fff' stroke-width='1.5' fill='none'/%3E%3Ccircle cx='13' cy='13' r='1.5' fill='%23fff'/%3E%3Ccircle cx='19' cy='13' r='1.5' fill='%23fff'/%3E%3C/svg%3E">
+
+  <!-- ========================================
+       样式表
+       ======================================== -->
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css?v=1.0.1">
+</head>
+
+<body>
+
+  <!-- ========================================
+       全局背景层
+       包含噪点、网格纹理等装饰元素
+       ======================================== -->
+
+  <!-- 全局胶片噪点层 -->
+  <div class="noise-layer" aria-hidden="true"></div>
+
+  <!-- 背景网格纹理 -->
+  <div class="grid-texture" aria-hidden="true"></div>
+
+  <!-- ========================================
+       左侧章节导航
+       固定在左侧，7个圆点对应7个章节
+       ======================================== -->
+  <nav class="nav" aria-label="章节导航">
+    <ul class="nav-list">
+      <!-- S1 序章 -->
+      <li class="nav-item">
+        <a href="#s1" class="nav-dot active" data-section="s1" aria-label="序章"></a>
+        <span class="nav-label">序章</span>
+      </li>
+      <!-- S2 数据觉醒 -->
+      <li class="nav-item">
+        <a href="#s2" class="nav-dot" data-section="s2" aria-label="数据觉醒"></a>
+        <span class="nav-label">数据觉醒</span>
+      </li>
+      <!-- S3 AI核心 -->
+      <li class="nav-item">
+        <a href="#s3" class="nav-dot" data-section="s3" aria-label="AI核心"></a>
+        <span class="nav-label">AI核心</span>
+      </li>
+      <!-- S4 智慧生活 -->
+      <li class="nav-item">
+        <a href="#s4" class="nav-dot" data-section="s4" aria-label="智慧生活"></a>
+        <span class="nav-label">智慧生活</span>
+      </li>
+      <!-- S5 数智中国 -->
+      <li class="nav-item">
+        <a href="#s5" class="nav-dot" data-section="s5" aria-label="数智中国"></a>
+        <span class="nav-label">数智中国</span>
+      </li>
+      <!-- S6 未来画布 -->
+      <li class="nav-item">
+        <a href="#s6" class="nav-dot" data-section="s6" aria-label="未来画布"></a>
+        <span class="nav-label">未来画布</span>
+      </li>
+      <!-- S7 尾声 -->
+      <li class="nav-item">
+        <a href="#s7" class="nav-dot" data-section="s7" aria-label="尾声"></a>
+        <span class="nav-label">尾声</span>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- ========================================
+       主内容区
+       包含7个章节的内容
+       ======================================== -->
+  <main class="main">
+
+    <!-- ====================================
+         S1 序章 Hero
+         全屏视觉 + 左侧文字叠加
+         Apple Vision Pro / OpenAI 级别
+         ==================================== -->
+    <section id="s1" class="section section-hero" data-section="s1">
+
+      <!-- 粒子背景层（Canvas）— 全屏，视觉主体 -->
+      <canvas id="particles-s1" class="particle-canvas particle-canvas--hero" aria-hidden="true"></canvas>
+
+      <!-- Mesh 光晕层 — 多点柔光，替代单点 glow -->
+      <div class="hero-mesh" aria-hidden="true">
+        <div class="hero-mesh__orb hero-mesh__orb--1"></div>
+        <div class="hero-mesh__orb hero-mesh__orb--2"></div>
+        <div class="hero-mesh__orb hero-mesh__orb--3"></div>
+      </div>
+
+      <!-- 渐变遮罩 — 左侧文字区可读性 -->
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <!-- Hero 内容区 — 左侧叠加 -->
+      <div class="hero-content">
+        <div class="hero-text">
+          <!-- Eyebrow -->
+          <span class="hero-eyebrow">AI × 未来生活</span>
+
+          <!-- 主标题 — 两行，左对齐 -->
+          <h1 class="hero-title">
+            <span class="hero-title__line">智启</span>
+            <span class="hero-title__line hero-title__line--dim">未来</span>
+          </h1>
+
+          <!-- 副标题 -->
+          <p class="hero-subtitle">AI赋能新生活</p>
+
+          <!-- CTA -->
+          <a href="#s2" class="hero-cta">
+            <span class="hero-cta__text">开始探索</span>
+            <svg class="hero-cta__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M8 3v10M3 8l5 5 5-5"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- 底部渐变 — 平滑过渡到下一章节 -->
+      <div class="hero-bottom-fade" aria-hidden="true"></div>
+    </section>
+
+    <!-- ====================================
+         S2 数据觉醒
+         用真实数据的视觉冲击，让用户意识到AI已无处不在
+         ==================================== -->
+    <section id="s2" class="section section-data" data-section="s2">
+
+      <!-- 章节光晕 -->
+      <div class="glow glow--data" aria-hidden="true"></div>
+
+      <!-- 章节内容容器 -->
+      <div class="section-content">
+
+        <!-- 章节标题区 -->
+        <div class="section-header">
+          <h2 class="section-title">
+            数据<span class="text-highlight">觉醒</span>
+          </h2>
+          <p class="section-subtitle">AI已经无处不在</p>
+        </div>
+
+        <!-- 数据指标区 -->
+        <div class="data-metrics">
+          <!-- 指标1：全球AI市场规模 — 蓝色系 -->
+          <div class="metric-card metric-card--blue">
+            <div class="metric-value">
+              <span class="counter" data-value="5200" data-suffix="亿">0</span>
+              <span class="metric-unit">美元</span>
+            </div>
+            <div class="metric-label">全球AI市场规模</div>
+          </div>
+
+          <!-- 指标2：中国AI专利申请 — 青色系 -->
+          <div class="metric-card metric-card--cyan">
+            <div class="metric-value">
+              <span class="counter" data-value="380" data-suffix="万">0</span>
+              <span class="metric-unit">件</span>
+            </div>
+            <div class="metric-label">中国AI专利申请</div>
+          </div>
+
+          <!-- 指标3：AI技术渗透率 — 绿色系 -->
+          <div class="metric-card metric-card--green">
+            <div class="metric-value">
+              <span class="counter" data-value="78" data-suffix="%">0</span>
+            </div>
+            <div class="metric-label">AI技术渗透率</div>
+          </div>
+        </div>
+
+        <!-- 图表区 -->
+        <div class="charts-container">
+          <!-- 折线图：AI市场规模增长 -->
+          <div class="chart-wrapper">
+            <h3 class="chart-title">AI市场规模增长</h3>
+            <svg class="chart-line" viewBox="0 0 600 300">
+              <!-- 图表路径将由 JS 生成 -->
+            </svg>
+          </div>
+
+          <!-- 柱状图：中国AI专利数量 -->
+          <div class="chart-wrapper">
+            <h3 class="chart-title">中国AI专利数量</h3>
+            <svg class="chart-bar" viewBox="0 0 600 300">
+              <!-- 图表路径将由 JS 生成 -->
+            </svg>
+          </div>
+
+          <!-- 环形图：AI渗透率 -->
+          <div class="chart-wrapper">
+            <h3 class="chart-title">AI渗透率</h3>
+            <svg class="chart-ring" viewBox="0 0 200 200">
+              <!-- 图表路径将由 JS 生成 -->
+            </svg>
+          </div>
+        </div>
+
+        <!-- 核心洞察 -->
+        <div class="insight">
+          <p class="insight-text">
+            "每一次搜索、每一次导航、每一次推荐，AI已经在你身边。"
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================
+         S3 AI核心
+         将AI运行原理可视化为一个活的、呼吸的神经网络
+         ==================================== -->
+    <section id="s3" class="section section-core" data-section="s3">
+
+      <!-- 章节光晕 -->
+      <div class="glow glow--core" aria-hidden="true"></div>
+
+      <!-- 章节内容容器 -->
+      <div class="section-content">
+
+        <!-- 章节标题区 -->
+        <div class="section-header">
+          <h2 class="section-title">
+            AI<span class="text-highlight">核心</span>
+          </h2>
+          <p class="section-subtitle">探索人工智能的运行原理</p>
+        </div>
+
+        <!-- 神经网络可视化区 -->
+        <div class="network-container">
+          <canvas id="network-canvas" class="network-canvas" aria-hidden="true"></canvas>
+        </div>
+
+        <!-- AI核心数据卡片 -->
+        <div class="core-cards">
+          <!-- 神经网络 -->
+          <div class="core-card">
+            <h3 class="core-card__title">神经网络</h3>
+            <div class="core-card__value">
+              <span class="text-data-sm">12</span>
+              <span class="core-card__unit">层</span>
+            </div>
+            <p class="core-card__desc">深度神经网络层数</p>
+          </div>
+
+          <!-- 大模型参数 -->
+          <div class="core-card">
+            <h3 class="core-card__title">大模型</h3>
+            <div class="core-card__value">
+              <span class="text-data-sm">1750</span>
+              <span class="core-card__unit">亿</span>
+            </div>
+            <p class="core-card__desc">模型参数量</p>
+          </div>
+
+          <!-- 训练数据 -->
+          <div class="core-card">
+            <h3 class="core-card__title">数据训练</h3>
+            <div class="core-card__value">
+              <span class="text-data-sm">45</span>
+              <span class="core-card__unit">TB</span>
+            </div>
+            <p class="core-card__desc">训练数据量</p>
+          </div>
+
+          <!-- 决策速度 -->
+          <div class="core-card">
+            <h3 class="core-card__title">智能决策</h3>
+            <div class="core-card__value">
+              <span class="text-data-sm">实时</span>
+            </div>
+            <p class="core-card__desc">毫秒级响应</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================
+         S4 智慧生活
+         用四个真实故事场景，让用户感受到AI正在改变日常生活
+         ==================================== -->
+    <section id="s4" class="section section-life" data-section="s4">
+
+      <!-- 章节光晕 -->
+      <div class="glow glow--life" aria-hidden="true"></div>
+
+      <!-- 章节内容容器 -->
+      <div class="section-content">
+
+        <!-- 章节标题区 -->
+        <div class="section-header">
+          <h2 class="section-title">
+            智慧<span class="text-highlight">生活</span>
+          </h2>
+          <p class="section-subtitle">AI正在改变我们的日常生活</p>
+        </div>
+
+        <!-- Bento Grid 布局 -->
+        <div class="bento-grid">
+
+          <!-- 卡片1：AI医疗诊断 -->
+          <div class="bento-card bento-card--large">
+            <div class="bento-card__content">
+              <h3 class="bento-card__title">凌晨3点的AI诊断</h3>
+              <p class="bento-card__story">
+                深夜，AI系统检测到异常心率，自动触发预警，3秒内完成初步诊断，为患者争取了宝贵的救治时间。
+              </p>
+              <div class="bento-card__data">
+                <div class="bento-card__metric">
+                  <span class="text-data-sm">99.7%</span>
+                  <span class="bento-card__label">诊断准确率</span>
+                </div>
+                <div class="bento-card__metric">
+                  <span class="text-data-sm">&lt;3秒</span>
+                  <span class="bento-card__label">响应时间</span>
+                </div>
+              </div>
+            </div>
+            <!-- 心率波形动画区 -->
+            <div class="bento-card__visual">
+              <canvas id="heartbeat-canvas" class="heartbeat-canvas" aria-hidden="true"></canvas>
+            </div>
+          </div>
+
+          <!-- 卡片2：智能交通调度 -->
+          <div class="bento-card">
+            <div class="bento-card__content">
+              <h3 class="bento-card__title">17毫秒的智能调度</h3>
+              <p class="bento-card__story">
+                城市交通系统在17ms内完成调度决策，让千万级城市的交通更加高效。
+              </p>
+              <div class="bento-card__data">
+                <div class="bento-card__metric">
+                  <span class="text-data-sm">17ms</span>
+                  <span class="bento-card__label">调度延迟</span>
+                </div>
+                <div class="bento-card__metric">
+                  <span class="text-data-sm">200万</span>
+                  <span class="bento-card__label">日均调度</span>
+                </div>
+              </div>
+            </div>
+            <!-- 交通流可视化区 -->
+            <div class="bento-card__visual">
+              <canvas id="traffic-canvas" class="traffic-canvas" aria-hidden="true"></canvas>
+            </div>
+          </div>
+
+          <!-- 卡片3：AI学习导师 -->
+          <div class="bento-card">
+            <div class="bento-card__content">
+              <h3 class="bento-card__title">专属AI学习导师</h3>
+              <p class="bento-card__story">
+                每个学生都拥有一位AI导师，个性化学习路径让学习效率提升40%。
+              </p>
+              <div class="bento-card__data">
+                <div class="bento-card__metric">
+                  <span class="text-data-sm">+40%</span>
+                  <span class="bento-card__label">学习效率</span>
+                </div>
+              </div>
+            </div>
+            <!-- 学习路径可视化区 -->
+            <div class="bento-card__visual">
+              <svg id="learning-path-svg" class="learning-path-svg" viewBox="0 0 300 200">
+                <!-- 学习路径将由 JS 生成 -->
+              </svg>
+            </div>
+          </div>
+
+          <!-- 卡片4：智能家居 -->
+          <div class="bento-card bento-card--large">
+            <div class="bento-card__content">
+              <h3 class="bento-card__title">家比你更懂你</h3>
+              <p class="bento-card__story">
+                你还没到家，空调已经开启，灯光调至舒适亮度，AI让家更懂你的需求。
+              </p>
+              <div class="bento-card__data">
+                <div class="bento-card__metric">
+                  <span class="text-data-sm">-35%</span>
+                  <span class="bento-card__label">能耗降低</span>
+                </div>
+              </div>
+            </div>
+            <!-- 智能家居示意区 -->
+            <div class="bento-card__visual">
+              <canvas id="smart-home-canvas" class="smart-home-canvas" aria-hidden="true"></canvas>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================
+         S5 数智中国
+         以国家叙事的宏大视角，展示中国数字化发展成就
+         ==================================== -->
+    <section id="s5" class="section section-china" data-section="s5">
+
+      <!-- 章节光晕 -->
+      <div class="glow glow--china" aria-hidden="true"></div>
+
+      <!-- 章节内容容器 -->
+      <div class="section-content">
+
+        <!-- 章节标题区 -->
+        <div class="section-header">
+          <span class="eyebrow">DIGITAL CHINA</span>
+          <h2 class="section-title">
+            数智<span class="text-highlight">中国</span>
+          </h2>
+          <p class="section-subtitle">数字化转型的中国实践</p>
+        </div>
+
+        <!-- 城市视觉区 -->
+        <div class="china-visual">
+          <canvas id="city-canvas" class="city-canvas" aria-hidden="true"></canvas>
+          <div class="city-overlay">
+            <h3 class="city-title">未来城市</h3>
+            <p class="city-subtitle">数据驱动的智慧城市</p>
+          </div>
+        </div>
+
+        <!-- 时间轴 -->
+        <div class="timeline">
+          <div class="timeline-line"></div>
+
+          <!-- 2020 -->
+          <div class="timeline-node" data-year="2020">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2020</span>
+              <h4 class="timeline-title">数字经济规模</h4>
+              <p class="timeline-desc">数字经济成为经济增长新引擎</p>
+            </div>
+          </div>
+
+          <!-- 2021 -->
+          <div class="timeline-node" data-year="2021">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2021</span>
+              <h4 class="timeline-title">智能制造试点</h4>
+              <p class="timeline-desc">智能制造示范工厂建设加速</p>
+            </div>
+          </div>
+
+          <!-- 2022 -->
+          <div class="timeline-node" data-year="2022">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2022</span>
+              <h4 class="timeline-title">数据要素市场</h4>
+              <p class="timeline-desc">数据要素市场化配置改革启动</p>
+            </div>
+          </div>
+
+          <!-- 2023 -->
+          <div class="timeline-node" data-year="2023">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2023</span>
+              <h4 class="timeline-title">数字中国建设</h4>
+              <p class="timeline-desc">数字中国建设整体布局规划发布</p>
+            </div>
+          </div>
+
+          <!-- 2024 -->
+          <div class="timeline-node" data-year="2024">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2024</span>
+              <h4 class="timeline-title">AI+行动</h4>
+              <p class="timeline-desc">人工智能+行动全面推进</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 政策成就卡片 -->
+        <div class="policy-cards">
+          <div class="policy-card">
+            <h4 class="policy-card__title">十五五规划</h4>
+            <p class="policy-card__desc">数字化转型目标明确</p>
+          </div>
+          <div class="policy-card">
+            <h4 class="policy-card__title">数字中国</h4>
+            <p class="policy-card__desc">数字基础设施建设</p>
+          </div>
+          <div class="policy-card">
+            <h4 class="policy-card__title">智能制造</h4>
+            <p class="policy-card__desc">产业数字化转型</p>
+          </div>
+          <div class="policy-card">
+            <h4 class="policy-card__title">科技创新</h4>
+            <p class="policy-card__desc">关键核心技术突破</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================
+         S6 未来画布 — 横向流动画布
+         左侧：AI演进时间轴
+         右侧：4个数据可视化节点，横向滚动
+         ==================================== -->
+    <section id="s6" class="section section-future" data-section="s6">
+
+      <!-- 章节光晕 -->
+      <div class="glow glow--future" aria-hidden="true"></div>
+
+      <!-- 章节内容容器 -->
+      <div class="section-content">
+
+        <!-- 章节标题区 -->
+        <div class="section-header">
+          <h2 class="section-title">
+            未来<span class="text-highlight">画布</span>
+          </h2>
+          <p class="section-subtitle">AI演进路径与未来图景</p>
+        </div>
+
+        <!-- 横向画布容器：时间轴 + 节点流 -->
+        <div class="future-canvas-wrap">
+
+          <!-- 左侧：演进时间轴 -->
+          <div class="future-timeline" aria-hidden="true">
+            <div class="future-timeline__line"></div>
+            <div class="future-timeline__node" data-year="算法突破">
+              <div class="future-timeline__dot"></div>
+              <span class="future-timeline__label">算法突破</span>
+            </div>
+            <div class="future-timeline__node" data-year="数据爆发">
+              <div class="future-timeline__dot"></div>
+              <span class="future-timeline__label">数据爆发</span>
+            </div>
+            <div class="future-timeline__node" data-year="全面渗透">
+              <div class="future-timeline__dot"></div>
+              <span class="future-timeline__label">全面渗透</span>
+            </div>
+            <div class="future-timeline__node" data-year="未来图景">
+              <div class="future-timeline__dot"></div>
+              <span class="future-timeline__label">未来图景</span>
+            </div>
+          </div>
+
+          <!-- 右侧：横向滚动节点 -->
+          <div class="future-nodes">
+
+            <!-- 节点 1：未来交互 -->
+            <div class="future-node">
+              <div class="future-node__header">
+                <span class="future-node__eyebrow">FUTURE INTERFACE</span>
+                <h3 class="future-node__title">未来交互</h3>
+              </div>
+              <div class="future-node__metric">
+                <span class="future-node__value text-data-sm">+78%</span>
+                <span class="future-node__label">AI交互渗透率</span>
+              </div>
+              <p class="future-node__desc">自然语言与多模态交互成为主流，人机边界逐渐消融</p>
+              <div class="future-node__visual">
+                <canvas id="future-interface-canvas" class="future-node__canvas" aria-hidden="true"></canvas>
+              </div>
+            </div>
+
+            <!-- 节点 2：数据城市 -->
+            <div class="future-node">
+              <div class="future-node__header">
+                <span class="future-node__eyebrow">DATA CITY</span>
+                <h3 class="future-node__title">数据城市</h3>
+              </div>
+              <div class="future-node__metric">
+                <span class="future-node__value text-data-sm">23</span>
+                <span class="future-node__unit">亿</span>
+                <span class="future-node__label">日均数据流通量</span>
+              </div>
+              <p class="future-node__desc">城市大脑实时调度千万级数据流，驱动智慧城市运转</p>
+              <div class="future-node__visual">
+                <canvas id="future-datacity-canvas" class="future-node__canvas" aria-hidden="true"></canvas>
+              </div>
+            </div>
+
+            <!-- 节点 3：精准健康 -->
+            <div class="future-node">
+              <div class="future-node__header">
+                <span class="future-node__eyebrow">PRECISION HEALTH</span>
+                <h3 class="future-node__title">精准健康</h3>
+              </div>
+              <div class="future-node__metric">
+                <span class="future-node__value text-data-sm">99.2%</span>
+                <span class="future-node__label">AI诊断准确率</span>
+              </div>
+              <p class="future-node__desc">从被动治疗到主动预防，AI让每个人拥有专属健康管家</p>
+              <div class="future-node__visual">
+                <canvas id="future-health-canvas" class="future-node__canvas" aria-hidden="true"></canvas>
+              </div>
+            </div>
+
+            <!-- 节点 4：智慧生态 -->
+            <div class="future-node">
+              <div class="future-node__header">
+                <span class="future-node__eyebrow">SMART ECOLOGY</span>
+                <h3 class="future-node__title">智慧生态</h3>
+              </div>
+              <div class="future-node__metric">
+                <span class="future-node__value text-data-sm">-42%</span>
+                <span class="future-node__label">碳排放降低</span>
+              </div>
+              <p class="future-node__desc">AI优化能源分配与资源循环，构建可持续发展新范式</p>
+              <div class="future-node__visual">
+                <canvas id="future-ecology-canvas" class="future-node__canvas" aria-hidden="true"></canvas>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================
+         S7 尾声
+         星空背景下，文字汇聚，渐隐收尾，留下余韵
+         ==================================== -->
+    <section id="s7" class="section section-ending" data-section="s7">
+
+      <!-- 粒子背景层（星空） -->
+      <canvas id="particles-s7" class="particle-canvas particle-canvas--ending" aria-hidden="true"></canvas>
+
+      <!-- 光晕层（多色汇聚） -->
+      <div class="glow glow--ending" aria-hidden="true"></div>
+
+      <!-- 章节内容容器 -->
+      <div class="section-content ending-content">
+
+        <!-- 结束语 -->
+        <div class="ending-text">
+          <p class="ending-line ending-line--1">拥抱AI时代</p>
+          <p class="ending-line ending-line--2">提升数字素养</p>
+          <p class="ending-line ending-line--3">共建数智未来</p>
+        </div>
+
+        <!-- 闭环 CTA — 回到序章 -->
+        <a href="#s1" class="ending-cta">
+          <span class="ending-cta__text">重新探索</span>
+          <svg class="ending-cta__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M8 13V3M3 8l5-5 5 5"/>
+          </svg>
+        </a>
+
+        <!-- 光晕汇聚效果 -->
+        <div class="ending-glow" aria-hidden="true"></div>
+
+        <!-- 渐隐遮罩 -->
+        <div class="ending-fade" aria-hidden="true"></div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================
+       AI 助手入口
+       右下角浮动按钮，点击展开对话面板
+       ======================================== -->
+  <div class="ai-assistant" id="aiAssistant">
+
+    <!-- 触发按钮 -->
+    <button class="ai-assistant__trigger" aria-label="AI助手" aria-expanded="false">
+      <!-- AI 图标 -->
+      <svg class="ai-assistant__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"/>
+        <path d="M8 14s-4 2-4 6v2h16v-2c0-4-4-6-4-6"/>
+        <circle cx="12" cy="6" r="1"/>
+      </svg>
+      <!-- 脉冲动画 -->
+      <span class="ai-assistant__pulse"></span>
+    </button>
+
+    <!-- 对话面板 -->
+    <div class="ai-assistant__panel" hidden role="dialog" aria-label="AI助手对话" aria-modal="true">
+
+      <!-- 面板头部 -->
+      <div class="ai-assistant__header">
+        <span class="ai-assistant__title">AI助手</span>
+        <button class="ai-assistant__close" aria-label="关闭">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4l8 8M12 4l-8 8"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- 面板内容 -->
+      <div class="ai-assistant__body" aria-live="polite">
+        <div class="ai-assistant__message">
+          <p>你好！我是AI助手，可以帮你了解本页面的内容。</p>
+          <p>你可以问我：</p>
+          <ul>
+            <li>这个页面讲了什么？</li>
+            <li>AI如何改变生活？</li>
+            <li>中国数字化发展成就有哪些？</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 面板底部（输入区） -->
+      <div class="ai-assistant__footer">
+        <input
+          type="text"
+          class="ai-assistant__input"
+          placeholder="输入你的问题..."
+          aria-label="输入问题"
+        >
+        <button class="ai-assistant__send" aria-label="发送">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2L7 9M14 2l-4 12-3-5-5-3z"/>
+          </svg>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ========================================
+       脚本
+       ======================================== -->
+
+  <!-- GSAP 动画库（defer 不阻塞 HTML 解析） -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+
+  <!-- 项目脚本 -->
+  <script type="module" src="js/main.js"></script>
+
+</body>
+</html>
