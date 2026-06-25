@@ -1215,6 +1215,8 @@ p {
               transform 0.4s var(--ease-standard);
   /* 内发光 — 模拟玻璃边缘折射 */
   position: relative;
+  display: flex;
+  flex-direction: column;
 }
 
 .bento-card::before {
@@ -1244,7 +1246,10 @@ p {
   color: var(--color-text-2);
   margin-bottom: var(--space-xl);
   line-height: 1.7;
-  max-width: 50ch;
+}
+
+.bento-card--large .bento-card__story {
+  max-width: none;
 }
 
 .bento-card__data {
@@ -1265,15 +1270,20 @@ p {
 }
 
 .bento-card__visual {
-  margin-top: var(--space-xl);
-  height: 200px;
+  margin-top: auto;
+  flex: 1;
+  min-height: 160px;
   border-radius: var(--radius-md);
   overflow: hidden;
 }
 
-/* 大卡片的可视化区域更大 */
+/* 大卡片：默认纵向 */
+.bento-card--large .bento-card__content {
+  min-width: 0;
+}
+
 .bento-card--large .bento-card__visual {
-  height: 240px;
+  min-height: 240px;
 }
 
 /* ----------------------------------------
@@ -2042,6 +2052,16 @@ p {
   .hero-title__line {
     font-size: clamp(48px, 7vw, 88px);
   }
+
+  /* 平板大卡片也左右并排，但缩小间距 */
+  .bento-card--large {
+    flex-direction: row;
+    gap: var(--space-lg);
+  }
+
+  .bento-card--large .bento-card__visual {
+    min-height: 240px;
+  }
 }
 
 /* ----------------------------------------
@@ -2104,6 +2124,22 @@ p {
 
   .bento-card--large {
     grid-column: span 2;
+    flex-direction: row;
+    align-items: stretch;
+    gap: var(--space-2xl);
+  }
+
+  .bento-card--large .bento-card__content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .bento-card--large .bento-card__visual {
+    flex: 1;
+    min-height: 320px;
+    margin-top: 0;
   }
 
   .policy-cards {
